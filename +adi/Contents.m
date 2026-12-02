@@ -30,6 +30,10 @@
 %   <a href="matlab:help adi.AD4692            ">AD4692</a>         - ADC
 %   <a href="matlab:help adi.AD4170            ">AD4170</a>         - ADC
 %   <a href="matlab:help adi.AD4190            ">AD4190</a>         - ADC
+%   <a href="matlab:help adi.AD4195            ">AD4195-4</a>       - ADC
+%   <a href="matlab:help adi.AD4195_8          ">AD4195-8</a>       - ADC
+%   <a href="matlab:help adi.AD4171_8          ">AD4171-8</a>       - ADC
+%   <a href="matlab:help adi.AD4190_8          ">AD4190-8</a>       - ADC
 %   <a href="matlab:help adi.ADAQ4224          ">ADAQ4224</a>       - ADAQ
 %   <a href="matlab:help adi.AD4858            ">AD4858</a>         - ADC
 %   <a href="matlab:help adi.AD7380            ">AD7380</a>         - ADC
